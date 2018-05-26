@@ -22,12 +22,12 @@ This project implement both an IRC client and an IRC server using Python.
 
 <h3>Wiki Pages:</h3>
 
-**[Server Information]()**
+**[Server Information](https://github.com/schnelled/IRC_Project/wiki/Server-Information)**
 
-**[Client Information]()**
+**[Client Information](https://github.com/schnelled/IRC_Project/wiki/Client-Information)**
 
-**[Support Code Information]()**
+**[Support Code Information](https://github.com/schnelled/IRC_Project/wiki/Support-Code-Information)**
 
-**[Class Information]()**
+**[Class Information](https://github.com/schnelled/IRC_Project/wiki/Class-Information)**
 
 **[RFC Documentation]()**
