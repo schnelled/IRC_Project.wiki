@@ -1,0 +1,1 @@
+<h3>This page contains information about the classes used in the IRC</h3>
