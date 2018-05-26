@@ -28,5 +28,6 @@ __Scenario #3:__ The client sent a null (junk) message
 8. Remove the client from the connection list
 
 5b. Wait for an error to occur
+
 6. Close the clients socket
 7. Remove the client from the connection list
