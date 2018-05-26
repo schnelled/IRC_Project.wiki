@@ -1,0 +1,1 @@
+<h3>This page contains information about the client side of the IRC</h3>
