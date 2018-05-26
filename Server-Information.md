@@ -6,6 +6,7 @@
 2. Create a server socket object
 3. Create an instance of a lobby (limited to 1 lobby)
 4. Upon successful server setup continuously loop
+
 5a. Wait for a client to communicate with the server **(3 possible scenarios)**
 
 __Scenario #1:__ The client is new to the server (client's first time connecting)
